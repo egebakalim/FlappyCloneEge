@@ -1,5 +1,5 @@
 
-# FlappyFlight
+# FlappyCloneEge
 
 ![Unity](https://img.shields.io/badge/Unity-6-black)
 ![C#](https://img.shields.io/badge/Language-C%23-512BD4)
@@ -13,6 +13,26 @@ during a focused two-day game development project.
 The project demonstrates modular gameplay architecture,
 2D physics, procedural obstacle generation, responsive
 mobile UI and cross-platform deployment.
+
+
+## Download and Play
+
+[Download FlappyCloneEge v1.0.0](https://github.com/egebakalim/FlappyCloneEge/releases/latest)
+
+Available builds:
+
+- Android APK
+- WebGL browser build
+
+### Run the Web Build
+
+1. Download and extract the Web ZIP.
+2. Open a terminal inside the extracted folder.
+3. Run `python -m http.server 8000`.
+4. Open http://localhost:8000 in your browser.
+
+Python 3 is required for local hosting.
+
 
 ## Screenshots
 
